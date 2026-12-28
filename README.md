@@ -1,6 +1,6 @@
 # Task 2: Quarterly User Access Review
 
-> **For your certificate you only need the steps in START-HERE.md.** This file describes the full project. It is optional.
+>
 
 **Field:** Cyber Security · **Level:** Foundation · **Time:** about 11 hours
 
